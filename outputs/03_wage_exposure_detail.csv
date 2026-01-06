@@ -1,0 +1,10 @@
+wage_level,exposure_level,total_employment,share
+Low Wage,Low Exposure,310,0.029495718363463368
+Low Wage,Medium Exposure,2480,0.23596574690770694
+Low Wage,High Exposure,7720,0.7345385347288297
+Mid Wage,Low Exposure,680,0.01815754339118825
+Mid Wage,Medium Exposure,14310,0.38210947930574096
+Mid Wage,High Exposure,22460,0.5997329773030707
+High Wage,Low Exposure,12350,0.4291174426685198
+High Wage,Medium Exposure,10910,0.37908269631688674
+High Wage,High Exposure,5520,0.19179986101459348

@@ -1,0 +1,11 @@
+occupation,soc_7,employment_count,hourly_wage_median,exposure,wage_category,sector_name,share_of_total
+Machinists,51-4041,420,23.18,9,Mid wage,Production,0.0054637700013008975
+Cleaners of Vehicles and Equipment,53-7061,300,16.34,9,Mid wage,Transportation & Material Moving,0.0039026928580720697
+Driver/Sales Workers,53-3031,230,15.69,9,Mid wage,Transportation & Material Moving,0.0029920645245219203
+"Grinding, Lapping, Polishing, and Buffing Machine",51-4033,220,20.24,9,Mid wage,Production,0.0028619747625861845
+"Coating, Painting, and Spraying Machine Setters, O",51-9124,190,21.69,9,Mid wage,Production,0.0024717054767789777
+Cement Masons and Concrete Finishers,47-2051,170,28.1,9,High wage,Construction & Extraction,0.002211525952907506
+Refuse and Recyclable Material Collectors,53-7081,120,29.89,9,High wage,Transportation & Material Moving,0.0015610771432288278
+Helpers--Production Workers,51-9198,60,19.55,9,Mid wage,Production,7.805385716144139e-4
+Machine Feeders and Offbearers,53-7063,60,19.51,9,Mid wage,Transportation & Material Moving,7.805385716144139e-4
+Landscaping and Groundskeeping Workers,37-3011,1400,18.12,8,Mid wage,Building & Grounds Maintenance,0.018212566671002992
